@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Counter</title>
+  <meta name="description" content="Count words, characters, sentences, paragraphs, and estimated reading time as you type." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Word Counter</h1>
+    <p class="intro">Paste or type your text below. The counts update as you write, and everything stays in your browser.</p>
+
+    <label for="text-input">Your text</label>
+    <textarea id="text-input" rows="12" placeholder="Start typing or paste your text here..." autofocus></textarea>
+
+    <section class="stats" aria-live="polite" aria-label="Text statistics">
+      <div class="stat"><span id="word-count">0</span><small>Words</small></div>
+      <div class="stat"><span id="char-count">0</span><small>Characters</small></div>
+      <div class="stat"><span id="char-no-spaces">0</span><small>Without spaces</small></div>
+      <div class="stat"><span id="sentence-count">0</span><small>Sentences</small></div>
+      <div class="stat"><span id="paragraph-count">0</span><small>Paragraphs</small></div>
+      <div class="stat"><span id="reading-time">0 sec</span><small>Reading time</small></div>
+    </section>
+
+    <div class="actions">
+      <button type="button" id="copy-button">Copy text</button>
+      <button type="button" id="clear-button">Clear</button>
+    </div>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
